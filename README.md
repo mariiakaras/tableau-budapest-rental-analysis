@@ -43,5 +43,5 @@ The Tableau Story is structured into six interactive views:
 ## Repository Structure
 
 ```text
-├── Budapest_Airbnb_Market_Analysis.twbx   # Packaged Tableau Workbook (Data + Viz)
+├── Budapest Airbnb Market Analysis.twbx   # Packaged Tableau Workbook (Data + Viz)
 └── README.md                             # Project documentation
