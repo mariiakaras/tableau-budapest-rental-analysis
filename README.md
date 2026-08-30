@@ -7,7 +7,7 @@
 
 ## Executive Summary
 
-An analytical investigation into the dynamics of the Budapest short-term rental market during the high-tourism summer period of 2025. Evaluating **37,808 listing snapshots** across July, August, and September, this project quantifies how major international events—specifically the **Formula 1 Hungarian Grand Prix** and the **Sziget Festival**—influence pricing behavior, host competition, capacity distribution, and regulatory compliance.
+An analytical investigation into the dynamics of the Budapest short-term rental market during the high-tourism summer period of 2025. Evaluating **37,808 listing snapshots** across July, August, and September, this project quantifies how major international events - specifically the **Formula 1 Hungarian Grand Prix** and the **Sziget Festival** - influence pricing behavior, host competition, capacity distribution, and regulatory compliance.
 
 ---
 
