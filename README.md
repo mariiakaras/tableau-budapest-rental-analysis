@@ -1,7 +1,7 @@
 # Budapest Airbnb Market Analysis: The Impact of Summer Mega-Events
 **Authors:** Mariia Karas, Liubov Undir, Yuliia Petrushko, Tetiana Tkachenko
 
-> **Interactive Dashboard:** [View Full Story on Tableau Public](https://public.tableau.com/shared/4FFG36MP8?:display_count=n&:origin=viz_share_link)
+> **Interactive Dashboard:** [View Full Story on Tableau Public](https://public.tableau.com/views/FinalProject_17852370610770/BudapestAirbnbMarketAnalysisTheImpactofSummerMega-Events?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
